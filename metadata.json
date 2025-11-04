@@ -1,0 +1,5 @@
+{
+  "name": "DinoQuiz",
+  "description": "An application that allows users to upload Word (.docx) and PDF files, reads the content, and automatically generates multiple-choice and essay questions for practice. Users can customize quiz difficulty, question counts, and timers, toggle themes, and use an AI feature to see answers and detailed explanations for each question.",
+  "requestFramePermissions": []
+}
